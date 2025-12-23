@@ -1,0 +1,78 @@
+*{
+    /* margin: 0; */
+    padding: 0;
+}
+body{
+    background-color: aquamarine;
+    display: grid;
+    text-align: center;
+    justify-content: center;
+}
+
+.container{
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    /* background: rgb(173, 250, 224); */
+}
+.box{
+    color: green;
+    height: 16vmin;
+    width: 16vmin;
+    background-color: rgb(2, 253, 170);
+    margin: 6px;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+    font-size: 7vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    height: 35px;
+    width: 54vmin;
+    background-color: rgb(0, 255, 149);
+    border-radius: 6px;
+    margin: 20px;
+    padding: 5px;
+    color: #ffffff;
+}
+.btn{
+    width: 30vmin;
+    color: 003366;
+    font-family: none;
+    Margin: 1rem;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    background-color: rgb(0, 255, 149);
+    border-radius: 1rem;
+    border: none;
+}
+#msg{
+    color: #003366;
+    font-size: 5vmin;
+    margin-bottom: 0;
+}
+.msg-container{
+    height: 20vmin;
+}
+.hide{
+    display: none;
+}
+.x{
+    color: brown;
+}
+.o{
+    color: blue;
+}
